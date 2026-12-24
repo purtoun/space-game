@@ -3,6 +3,8 @@
 #include <ctime>
 #include "library.h"
 
+
+int sgdusj = 0;
 class GameObject {
 protected:
     vec2 pos;
